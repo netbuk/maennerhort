@@ -4,7 +4,7 @@
   dabei_seit: "2022"
   wanderpokal: 1
   profile:
-    scolia: ""
+    scolia: "longplay"
     autodarts: ""
     grand_darts: ""
     target: ""
@@ -21,7 +21,7 @@
 - name: "Andy"
   nickname: ""
   rolle: "Mitglied"
-  dabei_seit: ""
+  dabei_seit: "2023"
   wanderpokal: 0
   profile:
     scolia: ""
@@ -54,8 +54,7 @@
   dabei_seit: "2023"
   wanderpokal: 0
   profile:
-    scolia: ""
-    autodarts: ""
+    scolia: "BIMBES-SANDMAN"
     autodarts: "BIMBES-SANDMAN"
     grand_darts: ""
     target: ""
